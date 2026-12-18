@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus empréstimos</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">IFPI · Biblioteca · 2026/02</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{TURMA}} · Código do leitor {{CODIGO}}</p>
+
+    <section class="resumo">
+      <div class="indicador">Empréstimos<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Devoluções pendentes<strong>{{PENDENTES}}</strong></div>
+      <div class="indicador">Livros devolvidos<strong>{{DEVOLVIDOS}}</strong></div>
+    </section>
+
+    <h2>Histórico de empréstimos</h2>
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>Capa</th>
+            <th>Livro</th>
+            <th>Autor</th>
+            <th>Empréstimo</th>
+            <th>Prazo</th>
+            <th>Devolução</th>
+          </tr>
+        </thead>
+        <tbody>{{EMPRESTIMOS}}</tbody>
+      </table>
+    </div>
+
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>

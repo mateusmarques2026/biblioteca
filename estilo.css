@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: #f4f7f6;
+    color: #17272b;
+    font-family: Arial, sans-serif;
+}
+
+.cartao {
+    width: min(100%, 900px);
+    padding: 32px;
+    border: 1px solid #dfe6e7;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 12px 32px #17333a12;
+}
+
+.login {
+    max-width: 460px;
+}
+
+.etiqueta {
+    margin: 0 0 8px;
+    color: #0f766e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+h2 {
+    margin: 0;
+}
+
+label {
+    display: block;
+    margin: 18px 0 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab8ba;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus {
+    outline: 3px solid #99f6e4;
+    border-color: #0f766e;
+}
+
+button,
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #0f766e;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.botao:hover {
+    background: #115e59;
+}
+
+.dica {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #edf6f4;
+    font-size: 14px;
+}
+
+#mensagem {
+    min-height: 1.5em;
+    color: #0f766e;
+    font-weight: bold;
+}
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.indicador {
+    padding: 18px;
+    border-radius: 12px;
+    background: #edf6f4;
+}
+
+.indicador strong {
+    display: block;
+    margin-top: 8px;
+    font-size: 28px;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #dfe6e7;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: #0f766e;
+    color: white;
+}
+
+.celula-capa {
+    width: 82px;
+}
+
+.capa-livro {
+    display: block;
+    width: 58px;
+    height: 82px;
+    border-radius: 6px;
+    background: #dfe6e7;
+    object-fit: cover;
+}
+
+.ok {
+    color: #087443;
+    font-weight: bold;
+}
+
+.alerta {
+    color: #b42318;
+    font-weight: bold;
+}
+
+.texto-alerta {
+    color: #b42318;
+}
+
+.vazio {
+    padding: 28px;
+    border: 1px dashed #aab8ba;
+    border-radius: 12px;
+    color: #607174;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .cartao {
+        padding: 20px;
+    }
+
+}

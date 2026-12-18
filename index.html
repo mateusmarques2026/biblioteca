@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca do IFPI</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="cartao login">
+    <p class="etiqueta">IFPI · Biblioteca</p>
+    <h1>Acesso do leitor</h1>
+    <p>Consulte seus livros, prazos e devoluções pendentes.</p>
+
+    <form action="/login" method="POST">
+      <label for="codigo">Código do leitor</label>
+      <input
+        id="codigo"
+        name="codigo"
+        placeholder="Ex.: LEITOR001"
+        autocomplete="username"
+        required
+      >
+
+      <label for="senha">Senha</label>
+      <input
+        id="senha"
+        name="senha"
+        type="password"
+        autocomplete="current-password"
+        required
+      >
+
+      <button type="submit">Acessar biblioteca</button>
+    </form>
+
+    <p class="dica">
+      Para testar, use o código <strong>LEITOR001</strong> e a senha
+      <strong>biblioteca-demo-1</strong>.
+    </p>
+    <p id="mensagem" role="status"></p>
+  </main>
+</body>
+</html>

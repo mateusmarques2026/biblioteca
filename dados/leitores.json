@@ -1,0 +1,86 @@
+[
+    {
+        "codigo": "LEITOR001",
+        "senha": "biblioteca-demo-1",
+        "nome": "Leitor de demonstração 1",
+        "turma": "Turma de demonstração",
+        "emprestimos": [
+            {
+                "livro": {
+                    "titulo": "1984",
+                    "autor": "George Orwell",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
+                },
+                "emprestadoEm": "2026-11-23",
+                "devolverAte": "2026-12-07",
+                "devolvidoEm": null
+            },
+            {
+                "livro": {
+                    "titulo": "Orgulho e Preconceito",
+                    "autor": "Jane Austen",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
+                },
+                "emprestadoEm": "2026-11-18",
+                "devolverAte": "2026-12-02",
+                "devolvidoEm": null
+            },
+            {
+                "livro": {
+                    "titulo": "O Grande Gatsby",
+                    "autor": "F. Scott Fitzgerald",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+                },
+                "emprestadoEm": "2026-10-19",
+                "devolverAte": "2026-11-02",
+                "devolvidoEm": "2026-10-30"
+            }
+        ]
+    },
+    {
+        "codigo": "LEITOR002",
+        "senha": "biblioteca-demo-2",
+        "nome": "Leitor de demonstração 2",
+        "turma": "Turma de demonstração",
+        "emprestimos": [
+            {
+                "livro": {
+                    "titulo": "Admirável Mundo Novo",
+                    "autor": "Aldous Huxley",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg"
+                },
+                "emprestadoEm": "2026-11-25",
+                "devolverAte": "2026-12-09",
+                "devolvidoEm": null
+            },
+            {
+                "livro": {
+                    "titulo": "Fahrenheit 451",
+                    "autor": "Ray Bradbury",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9781451673319-L.jpg"
+                },
+                "emprestadoEm": "2026-10-05",
+                "devolverAte": "2026-10-19",
+                "devolvidoEm": "2026-10-17"
+            }
+        ]
+    },
+    {
+        "codigo": "LEITOR003",
+        "senha": "biblioteca-demo-3",
+        "nome": "Leitor de demonstração 3",
+        "turma": "Turma de demonstração",
+        "emprestimos": [
+            {
+                "livro": {
+                    "titulo": "O Hobbit",
+                    "autor": "J. R. R. Tolkien",
+                    "imagemUrl": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg"
+                },
+                "emprestadoEm": "2026-11-30",
+                "devolverAte": "2026-12-14",
+                "devolvidoEm": null
+            }
+        ]
+    }
+]
