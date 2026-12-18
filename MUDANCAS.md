@@ -54,7 +54,7 @@ Exemplo:
 {
     "codigo": "LEITOR001",
     "senha": "biblioteca-demo-1",
-    "nome": "Leitor de demonstração 1",
+    "nome": "Mateus",
     "turma": "Turma de demonstração"
 }
 ```

@@ -89,18 +89,13 @@ button:hover,
     background: #115e59;
 }
 
-.dica {
-    margin-top: 20px;
-    padding: 12px;
-    border-radius: 8px;
-    background: #edf6f4;
-    font-size: 14px;
-}
-
 #mensagem {
-    min-height: 1.5em;
     color: #0f766e;
     font-weight: bold;
+}
+
+#mensagem:empty {
+    margin: 0;
 }
 
 .resumo {

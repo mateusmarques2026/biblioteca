@@ -2,7 +2,7 @@
     {
         "codigo": "LEITOR001",
         "senha": "biblioteca-demo-1",
-        "nome": "Leitor de demonstração 1",
+        "nome": "Mateus",
         "turma": "Turma de demonstração",
         "emprestimos": [
             {
@@ -40,7 +40,7 @@
     {
         "codigo": "LEITOR002",
         "senha": "biblioteca-demo-2",
-        "nome": "Leitor de demonstração 2",
+        "nome": "Nairon",
         "turma": "Turma de demonstração",
         "emprestimos": [
             {
@@ -68,7 +68,7 @@
     {
         "codigo": "LEITOR003",
         "senha": "biblioteca-demo-3",
-        "nome": "Leitor de demonstração 3",
+        "nome": "Ana",
         "turma": "Turma de demonstração",
         "emprestimos": [
             {
